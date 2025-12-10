@@ -1,0 +1,16 @@
+<table>
+    <thead>
+      <tr>
+        <th>summ</th>
+        <th>model</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for order in orders %}
+      <tr>
+          <td>{{order.price}}</td>
+          <td>{{order.model}}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>>

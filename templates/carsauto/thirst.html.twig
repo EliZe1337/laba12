@@ -1,0 +1,17 @@
+<table>
+    <thead>
+      <tr>
+        <th>chislo</th>
+        <th>name</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for order in orders %}
+      <tr>
+          <td>{{order.purchase_count}}</td>
+          <td>{{order.name}}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>>
+  
